@@ -4,11 +4,11 @@ import { MapPin, CalendarDays, Clock3, Heart, ArrowDown, Sparkles } from 'lucide
 import './styles.css';
 
 // Edit these values to personalize the invitation.
-const WEDDING_DATE = new Date('2027-01-28T15:00:00');
-const WEDDING_TIME = '3:00 PM – 5:00 PM';
-const VENUE_NAME = 'BUROJ';
-const VENUE_ADDRESS = 'Add venue address here';
-const MAP_URL = 'https://maps.app.goo.gl/3D3C8DjZZsSdYJzt7';
+const WEDDING_DATE = new Date('2027-01-28T18:00:00');
+const WEDDING_TIME = '6:00 PM – 7:30 PM';
+const VENUE_NAME = 'Al-Farouq';
+const VENUE_ADDRESS = 'El Malakeya Hall';
+const MAP_URL = 'https://maps.app.goo.gl/Lpdnh83JuoTEeXrG7';
 
 const photos = [
   { url: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85', alt: 'Romantic wedding flowers' },
